@@ -107,11 +107,11 @@ loom {
 dependencies {
 	// Minecraft
 	minecraft "com.mojang:minecraft:26.1.2"
-	neoForge "net.neoforged:neoforge:26.1.2.127"
+	neoForge "net.neoforged:neoforge:26.1.2.130"
 
 	// Dependencies
 	implementation("net.mezzdev.config:mezz_config-26.1.2-neoforge:0.7.1") {transitive = false}
-	implementation("mezz.jei:jei-26.1.2-neoforge:29.53.0.115") {transitive = false}
+	implementation("mezz.jei:jei-26.1.2-neoforge:29.54.0.123") {transitive = false}
 	implementation "org.appliedenergistics:guideme:26.1.17-beta"
 	implementation "org.appliedenergistics:appliedenergistics2:26.1.13-beta"
 	implementation "vazkii.patchouli:patchouli-neoforge:26.1-94"
