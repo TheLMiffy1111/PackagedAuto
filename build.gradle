@@ -117,7 +117,7 @@ dependencies {
 
 	// Dependencies
 	modImplementation("net.mezzdev.config:mezz_config-1.19.2-forge:0.7.1") {transitive = false}
-	modImplementation("mezz.jei:jei-1.19.2-forge:11.68.0.1085") {transitive = false}
+	modImplementation("mezz.jei:jei-1.19.2-forge:11.81.0.1103") {transitive = false}
 	modImplementation "dev.emi:emi-forge:1.1.24+1.19.2"
 	modImplementation "appeng:appliedenergistics2-forge:12.9.12"
 	modImplementation "vazkii.patchouli:Patchouli:1.19.2-77"
